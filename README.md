@@ -50,30 +50,6 @@ More: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 Solidity + Foundry, TypeScript (Node 22.15+), `@bloxchain/sdk`, `@bloxchain/contracts`, viem, Uniswap v3 SwapRouter02, ENS on Sepolia, static dashboard (Vite).
 Versions are pinned in `package.json`.
 
-## To do
-**ParticleCS Bloxchain**
-- [ ] Latest `@bloxchain/contracts` + `@bloxchain/sdk`, official addresses ([docs/ADDRESSES.md](docs/ADDRESSES.md))
-- [ ] Governed account on Sepolia: vault-01 TODO(me)
-- [ ] Allowed action tx TODO(me) · rejected action tx TODO(me)
-- [ ] 2–4 min video · root `FEEDBACK.md` · Bloxchain Builder Feedback Form completed
-
-**ENS — Best Integration of AI Agents with ENSv2**
-- [ ] Names registered on Sepolia and resolving; agent resolves at runtime, nothing hardcoded
-- [ ] Agent records (ENSIP-26; ENSIP-25 if available) — [docs/ENS_RECORDS.md](docs/ENS_RECORDS.md)
-- [ ] Live demo: TODO(me)
-
-**Uniswap — Build with Uniswap**
-- [ ] Open-source repo · `FEEDBACK.md` · Uniswap Developer Feedback Form completed with FEEDBACK.md link
-- [ ] Integration lines listed below
-
-## Where Uniswap is integrated
-| What | File:line |
-|---|---|
-| Build `exactInputSingle` params (recipient = vault) | TODO(me): `agent/src/swap.ts:L?` |
-| Quote before swap | TODO(me): `agent/src/swap.ts:L?` |
-| SwapRouter02 allowlisted in the vault | TODO(me): `scripts/setup-vault.ts:L?` |
-| Router address config | [docs/ADDRESSES.md](docs/ADDRESSES.md) |
-
 ## Quick start
 Full steps: [docs/SETUP.md](docs/SETUP.md).
 ```bash
@@ -94,19 +70,6 @@ test/        Foundry tests
 docs/        Plan, decisions, architecture, threat model, ENS records
 evidence/    Tx log and screenshots
 ```
-
-## On-chain evidence (Sepolia)
-| Step | Link |
-|---|---|
-| vault-01 deployed | TODO(me) |
-| Allowed swap | TODO(me) |
-| Rejected action | TODO(me) |
-| Tainted proposal held | TODO(me) |
-| Retire (revoke + clear) | TODO(me) |
-| Post-retire rejected attempt | TODO(me) |
-| vault-02 deployed | TODO(me) |
-| Migration | TODO(me) |
-| ENS repoint + tombstone | TODO(me) |
 
 ## AI usage
 AI tools helped build this project. Full file-level disclosure: [AI_USAGE.md](AI_USAGE.md).
